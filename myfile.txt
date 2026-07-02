@@ -3,3 +3,4 @@ this is the secondline
 this is my thirdline
 this is my fourthline
 this is my fifthline
+END OF THE FILE
